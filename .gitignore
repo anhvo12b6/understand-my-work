@@ -1,0 +1,38 @@
+# Dependencies
+**/node_modules/
+**/package-lock.json
+
+# Local env files
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# Build output
+**/dist/
+**/build/
+
+# Editor / IDE configuration files
+**/.vscode/
+**/.idea/
+**/*.suo
+**/*.ntvs*
+**/*.njsproj
+**/*.sln
+**/*.sw?
+
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive files / Temporary test files
+server/test.md
+**/test.md
